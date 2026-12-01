@@ -1,6 +1,6 @@
 # ARCKHÉSEO — seu site em destaque no Google, no Bing e nas IAs
 
-Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 
 O que é
 

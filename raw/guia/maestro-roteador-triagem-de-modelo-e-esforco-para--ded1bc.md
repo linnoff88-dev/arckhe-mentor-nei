@@ -1,6 +1,6 @@
 # maestro-roteador — triagem de modelo e esforço para Claude Code
 
-Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 
 PT EN ES
 

@@ -28,12 +28,12 @@ Ensinar a usar Claude Code e agentes de IA na prática, construindo junto.
 | video | https://www.youtube.com/watch?v=pqa_KO5Wegk | coletar_video.py | Vídeos por assunto com agentes |
 | video | https://www.youtube.com/watch?v=tfLpUHmpvFk | coletar_video.py | Instalaçêo do zero |
 | video | https://www.youtube.com/watch?v=Zb8TRf97zt8 | coletar_video.py | Agentes com LLM grátis |
-| guia | https://linnoff88-dev.github.io/arckhe-/guia/ | coletar_web.py --tipo guia | |
-| guia | https://linnoff88-dev.github.io/arckhe-/guia/ | coletar_web.py --tipo guia | |
-| guia | https://linnoff88-dev.github.io/arckhe-/guia/ | coletar_web.py --tipo guia | |
-| guia | https://linnoff88-dev.github.io/arckhe-/guia/ | coletar_web.py --tipo guia | |
-| guia | https://linnoff88-dev.github.io/arckhe-/guia/ | coletar_web.py --tipo guia | |
-| guia | https://linnoff88-dev.github.io/arckhe-/guia/ | coletar_web.py --tipo guia | |
+| guia | https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/ | coletar_web.py --tipo guia | |
+| guia | https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/ | coletar_web.py --tipo guia | |
+| guia | https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/ | coletar_web.py --tipo guia | |
+| guia | https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/ | coletar_web.py --tipo guia | |
+| guia | https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/ | coletar_web.py --tipo guia | |
+| guia | https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/ | coletar_web.py --tipo guia | |
 
 ## Fora do escopo
 - Opiniões pessoais e políticas, vida privada.

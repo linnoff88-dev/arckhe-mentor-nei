@@ -1,6 +1,6 @@
 # agente-claude-codex — Migrar do Claude pro Codex ou ficar agnóstico
 
-Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 
 O que é
 

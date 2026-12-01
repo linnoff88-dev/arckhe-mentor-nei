@@ -1,6 +1,6 @@
 # Atende Clínica — agenda, WhatsApp e equipe no Telegram para clínicas
 
-Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 
 O que é
 

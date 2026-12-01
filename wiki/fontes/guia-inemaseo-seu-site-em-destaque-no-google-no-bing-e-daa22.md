@@ -1,7 +1,7 @@
 # ARCKHÉSEO — seu site em destaque no Google, no Bing e nas IAs
 
 - Tipo: guia
-- Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+- Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 - Arquivo: raw/guia/ARCKHÉseo-seu-site-em-destaque-no-google-no-bing-e--daa22e.md
 
 ## Resumo

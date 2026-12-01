@@ -1,7 +1,7 @@
 # transformsite — seu site vira um agente de atendimento por chat
 
 - Tipo: guia
-- Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+- Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 - Arquivo: raw/guia/transformsite-seu-site-vira-um-agente-de-atendimen-f26733.md
 
 ## Resumo

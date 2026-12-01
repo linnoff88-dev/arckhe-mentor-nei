@@ -1,7 +1,7 @@
 # MakeShorts — Fábrica de Shorts com IA
 
 - Tipo: guia
-- Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+- Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 - Arquivo: raw/guia/makeshorts-fabrica-de-shorts-com-ia-70fe54.md
 
 ## Resumo

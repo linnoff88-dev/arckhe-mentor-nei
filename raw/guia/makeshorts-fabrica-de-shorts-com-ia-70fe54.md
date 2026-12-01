@@ -1,6 +1,6 @@
 # MakeShorts — Fábrica de Shorts com IA
 
-Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 
 O que é
 

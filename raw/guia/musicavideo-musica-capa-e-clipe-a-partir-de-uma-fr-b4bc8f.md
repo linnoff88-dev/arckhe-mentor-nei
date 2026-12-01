@@ -1,6 +1,6 @@
 # musicavideo — música, capa e clipe a partir de uma frase
 
-Origem: https://linnoff88-dev.github.io/arckhe-/guia/
+Origem: https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/
 
 PT EN ES
 
