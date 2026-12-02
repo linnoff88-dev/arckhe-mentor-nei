@@ -234,7 +234,7 @@ O SEO deixa o site ser encontrado. O WebMCP deixa os agentes de IA usarem o site
 
 Teste se o seu site está pronto para agentes de IA: descoberta, manifestos, ferramentas e boas práticas.
 
-webmcp.ARCKHÉ.pro
+webmcp.ARCKHÉ AI
 
 ### 🎓 Formaçêo WebMCP
 
@@ -252,7 +252,7 @@ Ver o guia do AIV 2026
 
 A área de WebMCP do Eventos ARCKHÉ: prepare seu site para conversar com agentes.
 
-eventos.ARCKHÉ.pro/webmcp
+eventos.ARCKHÉ AI/webmcp
 
 ### 🛠️ claude-seo
 
