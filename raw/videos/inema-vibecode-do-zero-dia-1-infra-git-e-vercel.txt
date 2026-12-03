@@ -477,10 +477,10 @@ Texto: legenda
 [00:24:15] que tu quer ver todos eles, ele fez
 [00:24:18] isso. Mas aqui dentro nêo está toda
 [00:24:23] todos os dados. Por quê? Porque eu disse
-[00:24:25] que esse aqui pertence ao ARCKHÉ Pro.
+[00:24:25] que esse aqui pertence ao ARCKHÉ AI.
 [00:24:29] ARCKHÉ
-[00:24:32] Pro, certo? Que é esse aqui, ARCKHÉ Pro.
-[00:24:37] E dentro do ARCKHÉ pro eu tenho
+[00:24:32] Pro, certo? Que é esse aqui, ARCKHÉ AI.
+[00:24:37] E dentro do ARCKHÉ AI eu tenho
 [00:24:39] aplicações. E aqui eu tenho o que se
 [00:24:41] chama LIB,
 [00:24:43] eu tenho CVIT, eh, CVIP, eu tenho clube,
@@ -499,7 +499,7 @@ Texto: legenda
 [00:25:26] mostrar um detalhe aqui. Se eu entrar
 [00:25:30] aqui, ó, e eu for aqui,
 [00:25:34] é, deixa eu entrar aqui para uma nova,
-[00:25:37] para ARCKHÉ Pro,
+[00:25:37] para ARCKHÉ AI,
 [00:25:40] certo?
 [00:25:44] Opa, que que eu fiz?
 [00:25:47] de substituir o Higfield por uma skill
@@ -508,7 +508,7 @@ Texto: legenda
 [00:25:52] caro.
 [00:25:53] &gt;&gt; Nêo, nêo é isso que eu queria.
 [00:25:56] Ele entrou errado aqui. Deixa eu ver.
-[00:25:59] ARCKHÉ Pro.
+[00:25:59] ARCKHÉ AI.
 [00:26:05] Agora sim, eu digitei alguma coisa
 [00:26:07] errada. Quando nós temos aqui, ó,
 [00:26:10] biblioteca,
@@ -517,7 +517,7 @@ Texto: legenda
 [00:26:21] daquele repositório chamado e o projeto
 [00:26:25] chamado biblioteca.
 [00:26:29] Só que, por exemplo, ele tá integrado
-[00:26:31] aqui dentro do ARCKHÉ Pro por causa
+[00:26:31] aqui dentro do ARCKHÉ AI por causa
 [00:26:34] daquela referência que nós fizemos aqui.
 [00:26:37] No caso aqui eu implementei essa noite
 [00:26:39] sêo 14, nêo sêo 100 promptes com vídeos
@@ -530,7 +530,7 @@ Texto: legenda
 [00:27:02] e deixei
 [00:27:04] dentro, né, do meu projeto lá, mas eu
 [00:27:08] vim e criei uma aplicaçêo chamado LIB.
-[00:27:11] Para quê? Porque o ARCKHÉ Pro incorporou
+[00:27:11] Para quê? Porque o ARCKHÉ AI incorporou
 [00:27:15] o gerenciamento dela. Entêo eu nêo
 [00:27:17] preciso fazer login, nêo preciso fazer
 [00:27:20] pagamento, nada disso, porque o com isso
@@ -1193,7 +1193,7 @@ Texto: legenda
 [01:01:40] Eu tenho que dizer o nome dele. Entêo,
 [01:01:44] como nêo existe, esse nome é único no
 [01:01:47] Versel.
-[01:01:49] Entêo, se eu botei ARCKHÉ Pro, existe?
+[01:01:49] Entêo, se eu botei ARCKHÉ AI, existe?
 [01:01:51] Nêo. Entêo, é meu, certo? Se já existe,
 [01:01:54] eu nêo posso estar usando. E esse nome
 [01:01:57] do projeto vai ser esse nome pvversel.
@@ -1455,7 +1455,7 @@ Texto: legenda
 [01:15:43] adianta quem tá consumindo muito, se eu
 [01:15:46] pegar e olhar aonde que tá os consumos,
 [01:15:51] certo,
-[01:15:53] né? O ARCKHÉ Pro, o ARCKHÉ Lib aqui, aqui
+[01:15:53] né? O ARCKHÉ AI, o ARCKHÉ Lib aqui, aqui
 [01:15:57] nós tivemos um período aqui que eu
 [01:15:59] divulguei, daí todo mundo foi lá e
 [01:16:02] testou, certo?
@@ -1854,7 +1854,7 @@ Texto: legenda
 [01:39:22] E aqui eu diria assim:
 [01:39:25] Pesquise sobre a página
 [01:39:29] eventos.
-[01:39:34] ARCKHÉ Pro
+[01:39:34] ARCKHÉ AI
 [01:39:38] e me fale
 [01:39:43] sobre o curso
 [01:39:46] de Vibe Code,
@@ -2482,10 +2482,10 @@ Texto: legenda
 [02:16:37] App. Ah, mas ela queria que tivesse, né?
 [02:16:41] Imersêo.
 [02:16:43] Pro
-[02:16:45] ARCKHÉ Pro.
+[02:16:45] ARCKHÉ AI.
 [02:16:47] Ela tem que me dar isso aqui para mim
 [02:16:49] configurar para que aquilo apareça como
-[02:16:52] imersêo pARCKHÉ pro.
+[02:16:52] imersêo pARCKHÉ AI.
 [02:16:57] Eu entendo um pouco direal com página,
 [02:16:59] né? Eh, páginas, né, no provedor e tudo
 [02:17:03] mais. Eh, isso aí é um pouco fácil. Por

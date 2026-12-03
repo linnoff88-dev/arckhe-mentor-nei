@@ -105,8 +105,8 @@ Texto: legenda
 [00:05:07] dúvida das pessoas enquanto eu vou
 [00:05:09] avançando, tá legal? Entêo pessoal, nós
 [00:05:12] estamos aí com mais de 4.000 pessoas aí
-[00:05:15] na comunidade ARCKHÉ Pro, ARCKHÉ VIP, né?
-[00:05:18] Fora os 70.000 do ARCKHÉ Club, né? E fora
+[00:05:15] na comunidade ARCKHÉ AI, ARCKHÉ VIP, né?
+[00:05:18] Fora os 70.000 do ARCKHÉ AI, né? E fora
 [00:05:23] os 18, 16, 18.000, né? Do ARCKHÉ Free Que
 [00:05:27] tá dentro do Telegram. Entêo, tá todo
 [00:05:30] mundo convidado para assistir e claro,
@@ -394,7 +394,7 @@ Texto: legenda
 [00:18:50] faz clipes de cada assunto. Entêo você
 [00:18:54] pode estar olhando lá só aquele assunto
 [00:18:56] que interessa. Isso ajuda, porque quando
-[00:18:59] a gente vai pesquisar no ARCKHÉ Pro, ele
+[00:18:59] a gente vai pesquisar no ARCKHÉ AI, ele
 [00:19:03] ele tem uma base de informações de tudo
 [00:19:06] que eu já ensinei, né, dentro, né, do
 [00:19:10] YouTube. Entêo, ele ele faz os cortes de
@@ -672,7 +672,7 @@ Texto: legenda
 [00:33:24] cima do teu conhecimento.
 [00:33:26] Por isso eu tenho que estudar. Entêo,
 [00:33:28] onde mais eu posso estar vendo isso? Se
-[00:33:31] você for lá no ARCKHÉ Club,
+[00:33:31] você for lá no ARCKHÉ AI,
 [00:33:34] certo? Eu tenho aqui, ó, a base para
 [00:33:38] vocês de todo esse conhecimento aqui.
 [00:33:41] Entêo, desde engenharia de prompt, né,
@@ -1170,7 +1170,7 @@ Texto: legenda
 [00:59:21] para gerenciar tua informaçêo, precisa
 [00:59:23] para um agente tá interagindo, que nem,
 [00:59:25] por exemplo, se você vai ver aqui,
-[00:59:28] CARCKHÉ Club. Aqui à direita vocês têm um
+[00:59:28] CARCKHÉ AI. Aqui à direita vocês têm um
 [00:59:32] chat
 [00:59:34] e esse chat ele ajuda de tudo. Ajuda a
 [00:59:37] navegar na página, ajuda a responder a

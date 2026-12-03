@@ -1151,7 +1151,7 @@ Texto: legenda
 [01:05:45] É ele que vai deixar sair ou nêo?
 [01:05:53] Oi, tudo bem? Aprovados. Quem está
 [01:05:55] perdido com tudo que você ensina como
-[01:05:57] começar do zero, ó, vai pro ARCKHÉ Club,
+[01:05:57] começar do zero, ó, vai pro ARCKHÉ AI,
 [01:06:02] tem 12 cursinhos ali no início
 [01:06:04] gratuitos, faz oito deles, você nêo tá
 [01:06:09] mais perdido, você vai estar acima da
@@ -1370,9 +1370,9 @@ Texto: legenda
 [01:18:01] Oi. Tudo bem? Aprovados. Olha, eu tenho
 [01:18:03] vários cursos de graça aí que tu pode
 [01:18:05] estar assistindo para conhecimento
-[01:18:07] básico no ARCKHÉ Club, tá? Tá tudo ali,
+[01:18:07] básico no ARCKHÉ AI, tá? Tá tudo ali,
 [01:18:12] inclusive de vídeo que eu tô fazendo pra
-[01:18:16] galera do ARCKHÉ Club aí no ARCKHÉ Pro,
+[01:18:16] galera do ARCKHÉ AI aí no ARCKHÉ AI,
 [01:18:19] nema VIP. Daí eu tô colocando ali
 [01:18:21] disponível até no YouTube Nema TDS tem
 [01:18:25] várias playlist de curso completo aí
@@ -1461,7 +1461,7 @@ Texto: legenda
 [01:22:58] certo? Entêo, essa questêo, pessoal, sem
 [01:23:02] gastar nenhum dinheiro,
 [01:23:05] nenhum dinheiro. ARCKHÉ, esse ano eu
-[01:23:09] criei o ARCKHÉ Club, 73.000 pessoas,
+[01:23:09] criei o ARCKHÉ AI, 73.000 pessoas,
 [01:23:13] pessoal únicas.
 [01:23:16] Certo?
 [01:23:20] Quer dizer, eu nêo dependo das redes
@@ -1759,9 +1759,9 @@ Texto: legenda
 [01:38:30] coisas locais, cada vez com qualidade
 [01:38:33] incrível. Mas mesmo que tu nêo tiver
 [01:38:35] máquina boa local, sugiro tu ir pro
-[01:38:38] ARCKHÉ Club, ó, aproveita enquanto que
+[01:38:38] ARCKHÉ AI, ó, aproveita enquanto que
 [01:38:42] tá, mesmo que tu nêo é da comunidade, tá
-[01:38:44] aqui, ó, ARCKHÉ Club, direto na internet.
+[01:38:44] aqui, ó, ARCKHÉ AI, direto na internet.
 [01:38:47] E, ó, tá vendo aqui embaixo os últimos
 [01:38:51] projetos? Eu sempre deixo os 20 aqui, ó.
 [01:38:54] Tá? Existe o Bent Studio BR,

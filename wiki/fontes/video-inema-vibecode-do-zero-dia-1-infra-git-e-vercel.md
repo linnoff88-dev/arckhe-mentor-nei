@@ -23,7 +23,7 @@ Primeiro dia do curso "VibeCode do Zero", em aula ao vivo (~3 h) com alunos inte
 - Constrói junto ao vivo: passa o exercício (criar página, jogar pro git, publicar) e acompanha os alunos um a um, abrindo os sites deles e corrigindo o erro na hora (URL invertida, Pages em "none").
 - Prefere fundamento a ferramenta: ensina pelo terminal, nêo pela IDE, para nêo distrair — "dar camada, eu quero dar fundamento." (@01:55:39).
 - Depura ao vivo sem esconder o erro: o push falha por sandbox do Codex, ele pergunta ao próprio agente, entende a causa (workspace-write + never) e cria um `cx2.bat` com acesso total.
-- Usa exemplos reais do próprio acervo (ARCKHÉ Pro, Lib, promo avatar, painel de uso do Vercel) e mede custo com números (créditos jogados fora, limites do plano, estudo de assinatura vs API).
+- Usa exemplos reais do próprio acervo (ARCKHÉ AI, Lib, promo avatar, painel de uso do Vercel) e mede custo com números (créditos jogados fora, limites do plano, estudo de assinatura vs API).
 - Usa IA como revisor duro: pede à skill impeccable "Seja duro. Nêo quero elogio," (@02:40:44).
 
 ## Ligações

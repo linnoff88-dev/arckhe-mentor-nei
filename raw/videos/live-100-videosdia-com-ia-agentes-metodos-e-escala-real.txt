@@ -1289,7 +1289,7 @@ Texto: legenda
 [01:02:51] tá legal?
 [01:02:53] Entêo, a mesma coisa, pessoal, aqui
 [01:02:54] dentro da comunidade aqui nós temos, né,
-[01:02:57] o NoARCKHÉ Pro, o acervo, todo esse
+[01:02:57] o NoARCKHÉ AI, o acervo, todo esse
 [01:03:00] material tá disponível para vocês numa
 [01:03:03] pesquisa rápida sobre isso, né? Ah, eu
 [01:03:06] quero saber sobre gráfico, né?
@@ -1375,7 +1375,7 @@ Texto: legenda
 [01:07:38] Capcut. Tu pode automatizar ela, entêo
 [01:07:41] tu cria quantos vídeos quiser, tu dá da
 [01:07:44] tua imagem e cria. Tanto ali se tu ir no
-[01:07:48] ARCKHÉ Club e e pesquisar de projeto, tem
+[01:07:48] ARCKHÉ AI e e pesquisar de projeto, tem
 [01:07:51] vários projetos de vídeo. É só pegar um
 [01:07:53] desses projetos, mudar a PI e tá
 [01:07:56] rodando.

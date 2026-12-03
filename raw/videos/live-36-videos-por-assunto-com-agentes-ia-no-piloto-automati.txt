@@ -181,7 +181,7 @@ Texto: legenda
 [00:09:47] Entêo tá, coloquei aí no ARCKHÉ TDS
 [00:09:50] precificar automações. Eu já fiz vários
 [00:09:53] outros cursos. Se vocês olharem lá em
-[00:09:55] NEMA Club, no ARCKHÉ Pro, tá lá o o
+[00:09:55] NEMA Club, no ARCKHÉ AI, tá lá o o
 [00:09:58] conteúdo também, mas senêo tá ali dentro
 [00:10:01] do ARCKHÉ TDS, né, a parte de preços de
 [00:10:05] negócio e no ARCKHÉ Consulte.
@@ -629,7 +629,7 @@ Texto: legenda
 [00:32:33] Tá? Entêo vamos lá pro pro outro papo
 [00:32:35] que eu queria falar para vocês. Olha só,
 [00:32:38] eu tô implementando,
-[00:32:40] tá? Se vocês forem lá pro ARCKHÉ Club,
+[00:32:40] tá? Se vocês forem lá pro ARCKHÉ AI,
 [00:32:48] olha só,
 [00:32:52] tu abrir aqui em projetos,
 [00:32:55] tem vários projetos novos que eu
@@ -1347,7 +1347,7 @@ Texto: legenda
 [01:10:29] aliás, de autoridade
 [01:10:31] e uma visêo de promoçêo. Ó, quando foi
 [01:10:35] promoçêo, ele falou: "Entra agora no
-[01:10:36] ARCKHÉ Club", etc. Pá, pá, pá, né? Entêo,
+[01:10:36] ARCKHÉ AI", etc. Pá, pá, pá, né? Entêo,
 [01:10:41] tava testando isso, esse tipo de coisa
 [01:10:43] nas três abordagens, certo? E daí eu dei
 [01:10:47] pronto, né? foi aprovado. Ele tá
@@ -2012,7 +2012,7 @@ Texto: legenda
 [01:51:03] Bom, vamos ver como é que tá aqui. Ainda
 [01:51:05] nêo terminou.
 [01:51:09] Já 6 minutos. Bom, depois eu eu atualizo
-[01:51:13] lá. Vai tá disponível ali no ARCKHÉ Club,
+[01:51:13] lá. Vai tá disponível ali no ARCKHÉ AI,
 [01:51:15] tá bom?
 [01:51:18] Até amanhê, pessoal. Se tudo correr bem,
 [01:51:23] nêo vou prender vocês mais aqui, tá bom?

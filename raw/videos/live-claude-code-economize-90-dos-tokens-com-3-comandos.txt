@@ -681,7 +681,7 @@ Texto: legenda
 [00:38:17] eu já consertei aqui. Entêo deixa eu só
 [00:38:20] fechar isso aqui,
 [00:38:24] tá? Que vai abrindo as telas.
-[00:38:28] Bom, pessoal, dentro do ARCKHÉ Pro agora
+[00:38:28] Bom, pessoal, dentro do ARCKHÉ AI agora
 [00:38:31] vocês têm uma área chamado biblioteca.
 [00:38:34] Tem biblioteca aqui, certo? Mas eu botei
 [00:38:37] um lib aqui, tá? Entêo esse lib, tá? Eu
@@ -1326,7 +1326,7 @@ Texto: legenda
 [01:13:13] Entêo, quando eu falo isso, né, quanto
 [01:13:16] tempo atrás eu já tinha os cursos de
 [01:13:18] humanoides,
-[01:13:20] né? Entêo, se eu chegar lá no ARCKHÉ Club
+[01:13:20] né? Entêo, se eu chegar lá no ARCKHÉ AI
 [01:13:26] e for lá em buscas,
 [01:13:30] vamos lá em cursos.
 [01:13:33] Humanoides.

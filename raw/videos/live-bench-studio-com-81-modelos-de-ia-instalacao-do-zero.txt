@@ -1607,7 +1607,7 @@ Texto: legenda
 [01:53:05] o que que tá nesse arquivo,
 [01:53:07] certo?
 [01:53:09] Entêo seria, ou seja, e se eu tô lá
-[01:53:13] usando o meu sistema aqui do ARCKHÉ Pro
+[01:53:13] usando o meu sistema aqui do ARCKHÉ AI
 [01:53:18] do lá CCBT, certo? Eu quero usar dentro
 [01:53:24] dele o fluxo para gerar fotos, etc. e
 [01:53:27] tudo. O que que eu posso criar? Eu crio

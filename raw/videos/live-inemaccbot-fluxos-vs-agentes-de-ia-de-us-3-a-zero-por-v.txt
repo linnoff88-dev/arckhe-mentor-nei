@@ -1479,7 +1479,7 @@ Texto: legenda
 [01:33:29] Eu quero
 [01:33:31] abrir um chat aqui e diz assim: "Quero
 [01:33:35] fazer divulgaçêo
-[01:33:38] do ARCKHÉ Club,
+[01:33:38] do ARCKHÉ AI,
 [01:33:42] certo?
 [01:33:44] Entêo eu vou criar um texto e tudo. Daí
 [01:33:46] aqui eu discuto até chegar no ponto da
@@ -1491,7 +1491,7 @@ Texto: legenda
 [01:34:07] ó.
 [01:34:09] Tá, tá. Daí tudo bem. Conversei com e
 [01:34:12] tudo. Digo, mas como posso
-[01:34:17] mostrar algo de bom no CARCKHÉ Club?
+[01:34:17] mostrar algo de bom no CARCKHÉ AI?
 [01:34:25] O pessoal quer o milagre,
 [01:34:30] mas a gente sabe que nêo existe. Tem que
 [01:34:35] estudar e testar muito. Como fazer

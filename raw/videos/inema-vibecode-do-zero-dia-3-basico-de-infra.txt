@@ -1108,7 +1108,7 @@ Texto: legenda
 [01:05:36] dizer, eu tenho aqui, ó, para VPS do
 [01:05:39] Eliseu, para mim nêo precisar botar
 [01:05:41] senha, eu criei uma chave pública,
-[01:05:44] certo? A mesma coisa, né? ARCKHÉ Club tem
+[01:05:44] certo? A mesma coisa, né? ARCKHÉ AI tem
 [01:05:49] uma chave pública, a privada tá aqui.
 [01:05:52] Essa chave pública eu vou criar e depois
 [01:05:55] eu vou copiar pro meu destino,
@@ -2036,7 +2036,7 @@ Texto: legenda
 [01:59:59] Entêo tanto faz. É mais numa estrutura
 [02:00:02] de planejamento de chave e tudo.
 [02:00:08] Entêo, desse cara aqui, ó, eu tenho
-[02:00:11] várias, ó. Eu tenho do ARCKHÉ Club
+[02:00:11] várias, ó. Eu tenho do ARCKHÉ AI
 [02:00:14] separado. Eu tenho quando eu crio para
 [02:00:16] alguém, eu crio ela separado.
 [02:00:23] Isso que eu nêo uso, esse meu, esse PC

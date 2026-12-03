@@ -154,8 +154,8 @@ Texto: legenda
 [00:07:34] pegou e fez uma análise nessa 114 e ó,
 [00:07:37] me chamou de lixo mesmo. Certo? Entêo o
 [00:07:40] que que eu fiz? Eu peguei para vocês
-[00:07:43] aqui, ó, e tá lá no ARCKHÉ Club, certo?
-[00:07:47] Se vocês entrarem no ARCKHÉ Club aqui, ó,
+[00:07:43] aqui, ó, e tá lá no ARCKHÉ AI, certo?
+[00:07:47] Se vocês entrarem no ARCKHÉ AI aqui, ó,
 [00:07:50] descerem lá últimos projetos, tá aqui
 [00:07:53] audit
 [00:07:55] ablaçêo CC, ó, auditoria de ablaçêo do
@@ -659,7 +659,7 @@ Texto: legenda
 [00:34:55] já olho as mensagens, tá pessoal?
 [00:34:58] Ó, ele botou aqui, ó, o corvo tá no ar e
 [00:35:01] agora o 4174
-[00:35:04] é o ARCKHÉ Club. Vamos ver o que que ele
+[00:35:04] é o ARCKHÉ AI. Vamos ver o que que ele
 [00:35:06] me fez,
 [00:35:09] tá?
 [00:35:10] Vamos ver.
@@ -1171,14 +1171,14 @@ Texto: legenda
 [01:04:32] aqui que eu quero estudar
 [01:04:36] aqui. É o
 [01:04:39] Ah, sim. Vamos falar um pouquinho do
-[01:04:41] ARCKHÉ Pro,
+[01:04:41] ARCKHÉ AI,
 [01:04:46] certo? Nem pro aqui.
 [01:04:53] Olha só, pessoal.
 [01:04:55] Entêo, de novo, tô colocando aqui os
 [01:04:58] conteúdos
 [01:05:00] e se nós entrar aqui no acervo,
 [01:05:03] pessoal, já tem 17.000 conteúdos dentro
-[01:05:07] do nosso sistema do ARCKHÉ Pro, cada vez
+[01:05:07] do nosso sistema do ARCKHÉ AI, cada vez
 [01:05:11] mais arredondado, né? Tudo que a gente
 [01:05:15] publica nas comunidades aí dentro do
 [01:05:18] ARCKHÉ VIP, vem para cá consolidado como
@@ -1196,7 +1196,7 @@ Texto: legenda
 [01:05:53] eu mandei publicar, né, alguma coisa no
 [01:05:56] portal,
 [01:05:58] ele atualiza lá no portal, por exemplo,
-[01:06:01] no ARCKHÉ Club.
+[01:06:01] no ARCKHÉ AI.
 [01:06:03] Certo?
 [01:06:05] Deixa eu ver
 [01:06:08] mais para cima. Tem que ser,
@@ -1216,7 +1216,7 @@ Texto: legenda
 [01:07:03] Entêo dentro dessa base de dados mais
 [01:07:05] dessa de base de dados depois é levado
 [01:07:09] para dentro, né, do sistema, né, do
-[01:07:13] ARCKHÉ Pro. Entêo você faz uma escada de
+[01:07:13] ARCKHÉ AI. Entêo você faz uma escada de
 [01:07:17] informaçêo,
 [01:07:19] tá? A mesma coisa eu posso mostrar para
 [01:07:22] vocês aqui, ó.
