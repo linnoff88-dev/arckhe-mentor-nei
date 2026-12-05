@@ -870,7 +870,7 @@ Texto: legenda
 [00:48:35] passou.
 [00:48:40] Tá. Escolhe uma conta.
 [00:48:43] Escolhei a conta.
-[00:48:46] Espaço cARCKHÉ. Continuar.
+[00:48:46] Espaço cinema. Continuar.
 [00:49:00] Deixa eu ver por que o meu tá dando erro
 [00:49:02] aqui.
 [00:49:16] depois

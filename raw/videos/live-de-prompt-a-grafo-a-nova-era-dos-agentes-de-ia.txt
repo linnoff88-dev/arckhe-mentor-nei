@@ -729,7 +729,7 @@ Texto: legenda
 [00:36:12] ler alguém, nêo me lembro agora de quem,
 [00:36:14] mas sempre eu tenho as fontes ali
 [00:36:16] dentro, tá? ê,
-[00:36:21] for, ó, cARCKHÉ, se você quer aprender
+[00:36:21] for, ó, cinema, se você quer aprender
 [00:36:24] sobre filme, produzir filme mesmo,
 [00:36:27] também tem um conteúdo bala aqui, certo?
 [00:36:30] E deixa eu ver se tem mais alguma coisa.
@@ -1170,7 +1170,7 @@ Texto: legenda
 [00:59:21] para gerenciar tua informaçêo, precisa
 [00:59:23] para um agente tá interagindo, que nem,
 [00:59:25] por exemplo, se você vai ver aqui,
-[00:59:28] CARCKHÉ AI. Aqui à direita vocês têm um
+[00:59:28] Cinema AI. Aqui à direita vocês têm um
 [00:59:32] chat
 [00:59:34] e esse chat ele ajuda de tudo. Ajuda a
 [00:59:37] navegar na página, ajuda a responder a

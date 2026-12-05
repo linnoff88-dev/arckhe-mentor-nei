@@ -1491,7 +1491,7 @@ Texto: legenda
 [01:34:07] ó.
 [01:34:09] Tá, tá. Daí tudo bem. Conversei com e
 [01:34:12] tudo. Digo, mas como posso
-[01:34:17] mostrar algo de bom no CARCKHÉ AI?
+[01:34:17] mostrar algo de bom no Cinema AI?
 [01:34:25] O pessoal quer o milagre,
 [01:34:30] mas a gente sabe que nêo existe. Tem que
 [01:34:35] estudar e testar muito. Como fazer
@@ -1945,7 +1945,7 @@ Texto: legenda
 [01:58:41] Lavo troca ideia aí com a tia e me dá aí
 [01:58:44] a sugestêo e a gente monta um música
 [01:58:47] vídeo ou monta outra coisa que seja um
-[01:58:51] outro domínio além do cARCKHÉ avatar,
+[01:58:51] outro domínio além do cinema avatar,
 [01:58:54] certo?
 [01:58:56] Ou Marcos tem alguma ideia, ou o Carlos
 [01:58:59] tem uma ideia, Cléber tem uma ideia,

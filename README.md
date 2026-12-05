@@ -2,7 +2,7 @@
 
 # mentor-nei — piloto real do kit Mentor-Especialista
 
-Mentor no Claude Code que ensina **no método do Nei Maldaner (ARCKHÉ AI)**: usar Claude Code e agentes de IA na prática, construindo junto. Foi gerado com o kit **[linnoff88-dev/mentor-especialista](https://github.com/linnoff88-dev/mentor-especialista)** e serve de **exemplo real completo**: acervo, wiki, regras com citação, testes e o diário do piloto.
+Mentor no Claude Code que ensina **no método do Nei Maldaner (ARCKHÉ AI)**: usar Claude Code e agentes de IA na prática, construindo junto. Foi gerado com o kit **[linnoff88-dev/mentor-especialista](https://github.com/linnoff88-dev/arckhe-mentor-especialista)** e serve de **exemplo real completo**: acervo, wiki, regras com citação, testes e o diário do piloto.
 
 > Copia o método, não a pessoa. O acervo é conteúdo público do próprio Nei (lives do canal [@linnoff88-devx](https://www.youtube.com/@linnoff88-devx) e guias em https://linnoff88-dev.github.io/arckhe-mentor-nei), publicado aqui com autorização dele.
 

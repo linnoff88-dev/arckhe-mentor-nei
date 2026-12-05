@@ -894,7 +894,7 @@ Texto: legenda
 [00:45:25] eu vou botar GitHub e botar aqui,
 [00:45:29] ê, nêo, vamos lá no no outro que fica
 [00:45:32] melhor.
-[00:45:35] CARCKHÉ TDS
+[00:45:35] Cinema TDS
 [00:45:39] ou FTD. Vamos ver pegar aqui. FtD.
 [00:45:43] Entrei no FTD. um outro usuário. Entêo,
 [00:45:46] github.com,
@@ -2677,7 +2677,7 @@ Texto: legenda
 [02:34:15] userema
 [02:34:17] FTD.
 [02:34:53] Obrigado.
-[02:34:54] &gt;&gt; O repositório é cARCKHÉ. Nêo,
+[02:34:54] &gt;&gt; O repositório é cinema. Nêo,
 [02:35:00] testes um.
 [02:35:33] Que confusêo por causa de segurança
 [02:35:35] aqui.
