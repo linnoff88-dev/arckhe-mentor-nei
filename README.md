@@ -1,10 +1,10 @@
-[![arckhe-mentor-nei — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentor-nei/)
+[![arckhe-mentor-nei — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/)
 
 # mentor-nei — piloto real do kit Mentor-Especialista
 
 Mentor no Claude Code que ensina **no método do Nei Maldaner (ARCKHÉ AI)**: usar Claude Code e agentes de IA na prática, construindo junto. Foi gerado com o kit **[linnoff88-dev/mentor-especialista](https://github.com/linnoff88-dev/arckhe-mentor-especialista)** e serve de **exemplo real completo**: acervo, wiki, regras com citação, testes e o diário do piloto.
 
-> Copia o método, não a pessoa. O acervo é conteúdo público do próprio Nei (lives do canal [@linnoff88-devx](https://www.youtube.com/@linnoff88-devx) e guias em https://linnoff88-dev.github.io/arckhe-mentor-nei), publicado aqui com autorização dele.
+> Copia o método, não a pessoa. O acervo é conteúdo público do próprio Nei (lives do canal [@linnoff88-devx](https://www.youtube.com/@linnoff88-devx) e guias em https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/), publicado aqui com autorização dele.
 
 ## Números
 
@@ -32,7 +32,7 @@ Dentro do Claude Code:
 ```
 /nei-ensina me ensina a fazer um hook Stop que bloqueia enquanto o TODO.md tiver itens abertos
 /nei-revisa caminho/do/script.py
-/nei-ingere https://linnoff88-dev.github.io/arckhe-mentor-nei/<outro-guia>/guia/
+/nei-ingere https://linnoff88-dev.github.io/arckhe-mentor-nei/<outro-guia/>/guia/
 ```
 
 ## O que olhar
