@@ -98,7 +98,7 @@ openssl rand -hex 16
 git, curl, Python 3 e Node 18+. Um agente de IA (Claude Code ou Codex CLI) para as etapas de extraçêo e redaçêo.
 
 ```
-git clone https://github.com/linnoff88-dev/ARCKHÉseo-metodo
+git clone https://github.com/linnoff88-dev/arckhe-mentor-nei/
 ```
 
 Passo a passo
