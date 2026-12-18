@@ -32,7 +32,7 @@ Dentro do Claude Code:
 ```
 /nei-ensina me ensina a fazer um hook Stop que bloqueia enquanto o TODO.md tiver itens abertos
 /nei-revisa caminho/do/script.py
-/nei-ingere https://linnoff88-dev.github.io/arckhe-mentor-nei/<outro-guia/>/guia/
+/nei-ingere https://linnoff88-dev.github.io/arckhe-mentor-nei/guia/<outro-guia/>/guia/
 ```
 
 ## O que olhar
